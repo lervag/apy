@@ -12,7 +12,7 @@ classifiers = [
   "Programming Language :: Python :: 3",
 ]
 dependencies = [
-  "anki==26.9.5",
+  "anki==26.11",
   "beautifulsoup4==4.15.0",
   "html5lib==1.1",
   "markdown==3.11.4",
@@ -32,10 +32,10 @@ apy = "apyanki.cli:main"
 [dependency-groups]
 dev = [
   "pytest==9.2.0",
-  "pyrefly==1.5.2",
-  "ruff==0.17.6",
+  "pyrefly==1.5.3",
+  "ruff==0.17.7",
   "types-beautifulsoup4==4.12.0.20250516",
-  "types-markdown==3.11.4.20261128",
+  "types-markdown==3.11.4.20261206",
 ]
 
 [build-system]
