@@ -19,7 +19,7 @@ dependencies = [
   "markdownify==1.2.4",
   "readchar==4.2.2",
   "rich==15.0.0",
-  "typer==0.29.3",
+  "typer==0.29.4",
 ]
 
 [project.urls]
@@ -33,9 +33,9 @@ apy = "apyanki.cli:main"
 dev = [
   "pytest==9.2.0",
   "pyrefly==1.5.3",
-  "ruff==0.17.7",
+  "ruff==0.17.8",
   "types-beautifulsoup4==4.12.0.20250516",
-  "types-markdown==3.11.4.20261206",
+  "types-markdown==3.11.4.20261217",
 ]
 
 [build-system]
