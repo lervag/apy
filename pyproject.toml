@@ -19,7 +19,7 @@ dependencies = [
   "markdownify==1.2.4",
   "readchar==4.2.2",
   "rich==15.0.0",
-  "typer==0.29.4",
+  "typer==0.29.5",
 ]
 
 [project.urls]
